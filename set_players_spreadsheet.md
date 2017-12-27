@@ -10,14 +10,14 @@ For example: `A2`, `B5:B`, `A1:E4`, `Sheet2!C3:D3`
 If your tournament does not have team, then replace `<range_team_name>` by `none`.   
 Example: `::set_players_spreadsheet 1234567890ABCDEF none B2 0 N 8`
 
-`<incr_column>` and  `<incr_row>` must be formulas.   
+`<incr_column>` and  `<incr_row>` must be formulas. Divisions only gives integer, no floating point number.  
 Example: `::set_players_spreadsheet 1234567890ABCDEF A2 B2:E2 N/8*6 N%8 16`   
 For this example, the teams will be:
-- 1st team: A2 as team name and B2:E2 as players
-- 2nd team: A3 as team name and B3:E3 as players
+- 1st team: A2 as team name and B2:E2 as players (incr_column = 0/8*6 = 0; incr_row = 0%8 = 0)
+- 2nd team: A3 as team name and B3:E3 as players (incr_column = 1/8*6 = 0; incr_row = 1%8 = 1)
 - etc...
-- 9th team: G2 as team name and H2:K2 as players
-- 10th team: G3 as team name and H3:K3 as players
+- 9th team: G2 as team name and H2:K2 as players (incr_column = 8/8*6 = 6; incr_row = 8%8 = 0)
+- 10th team: G3 as team name and H3:K3 as players (incr_column = 9/8*6 = 6; incr_row = 9%8 = 1)
 - etc...
 
 ![](https://puu.sh/yOJv9/273ae38a0f.png)
