@@ -2,6 +2,6 @@
 
 | Command                 | Example                     |
 | ----------------------- | --------------------------- |
-| `set_admin_role <role>` | `set_admin_role @Bot Admin` |
+| `::set_admin_role <role>` | `::set_admin_role @Bot Admin` |
 
 **IMPORTANT:** You must be the owner of the Discord server to use this command.
