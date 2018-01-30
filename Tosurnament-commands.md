@@ -12,3 +12,5 @@ Also, you can have a description of each command by going to their corresponding
 - [set_player_role](https://github.com/SpartanPlume/Tosurnament/wiki/set_player_role)
 - [set_players_spreadsheet](https://github.com/SpartanPlume/Tosurnament/wiki/set_players_spreadsheet)
 - [register](https://github.com/SpartanPlume/Tosurnament/wiki/register)
+- [set_schedules_spreadsheet](https://github.com/SpartanPlume/Tosurnament/wiki/set_schedules_spreadsheet)
+- [reschedule](https://github.com/SpartanPlume/Tosurnament/wiki/reschedule)
