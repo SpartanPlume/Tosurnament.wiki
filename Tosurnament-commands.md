@@ -1,6 +1,6 @@
 **Tosurnament** is a Discord Bot which gives roles to players with an automatic process. More uses to come.
 
-Also, you can have a description of each command by going to their corresponding page:
+Here is a list of each command:
 - [link](https://github.com/SpartanPlume/Tosurnament/wiki/link)
 - [auth](https://github.com/SpartanPlume/Tosurnament/wiki/auth)
 - [create_tournament](https://github.com/SpartanPlume/Tosurnament/wiki/create_tournament)
