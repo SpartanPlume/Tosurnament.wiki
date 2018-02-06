@@ -12,3 +12,4 @@ Here is a list of each command:
 - [register](https://github.com/SpartanPlume/Tosurnament/wiki/register)
 - [set_schedules_spreadsheet](https://github.com/SpartanPlume/Tosurnament/wiki/set_schedules_spreadsheet)
 - [reschedule](https://github.com/SpartanPlume/Tosurnament/wiki/reschedule)
+- [name_change](https://github.com/SpartanPlume/Tosurnament/wiki/name_change)
