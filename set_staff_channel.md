@@ -1,4 +1,4 @@
-**set_staff_channel** sets a staff channel for the bot to message the staff. Currently not used.
+**set_staff_channel** sets a staff channel for the bot to message the staff.
 
 | Command                         | Example                          |
 | ------------------------------- | -------------------------------- |
