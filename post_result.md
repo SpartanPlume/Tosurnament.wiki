@@ -1,4 +1,4 @@
-**post_result** posts the result of a match and, if challonge is set (see set_challonge), update the challonge accordingly.
+**post_result** posts the result of a match and, if challonge is set (see [set_challonge](https://github.com/SpartanPlume/Tosurnament/wiki/set_challonge)), update the challonge accordingly.
 
 | Command | Example |
 | ------- | ------- |
