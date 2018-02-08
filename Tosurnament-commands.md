@@ -15,3 +15,4 @@ Here is a list of each command:
 - [register](https://github.com/SpartanPlume/Tosurnament/wiki/register)
 - [reschedule](https://github.com/SpartanPlume/Tosurnament/wiki/reschedule)
 - [post_result](https://github.com/SpartanPlume/Tosurnament/wiki/post_result)
+- [set_post_result_message](https://github.com/SpartanPlume/Tosurnament/wiki/set_post_result_message)
