@@ -17,5 +17,7 @@ Here is a list of each command:
 - [name_change](https://github.com/SpartanPlume/Tosurnament/wiki/name_change)
 - [register](https://github.com/SpartanPlume/Tosurnament/wiki/register)
 - [reschedule](https://github.com/SpartanPlume/Tosurnament/wiki/reschedule)
+- [take_match](https://github.com/SpartanPlume/Tosurnament/wiki/take_match)
+- [drop_match](https://github.com/SpartanPlume/Tosurnament/wiki/drop_match)
 - [post_result](https://github.com/SpartanPlume/Tosurnament/wiki/post_result)
 - [set_post_result_message](https://github.com/SpartanPlume/Tosurnament/wiki/set_post_result_message)
