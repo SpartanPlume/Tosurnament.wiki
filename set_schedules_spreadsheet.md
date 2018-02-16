@@ -5,7 +5,7 @@
 | `::set_schedules_spreadsheet <spreadsheet_id> <range> <team_name1_pos> <team_name2_pos> <referee_pos> <time_part1> <time_part2> ...` | `::set_schedules_spreadsheet 1234567890ABCDEF Sheet1!A:Z (1, 0) (2, 0) (6, 0) (3, 0, "%d") (4, 0, "%b") (5, 0, "%H:%M")` |
 
 `<range>` must be a range containing all the times and their corresponding data (team names, referee...). A range is an array of cells.   
-For example: `A2`, `B5:B`, `A1:E4`, `Sheet2!C3:D3`
+For example: `A2`, `B5:B`, `A1:E4`, `Sheet2!C3:D3`   
 **IMPORTANT:** If your sheet name (`Sheet2` in the example) has spaces in it, you **must** write the range with quotation marks (`"`). Example: `"My Sheet!A1:D6"`
 
 `<team_name1_pos>`, `<team_name2_pos>`, `<referee_pos>` must be defined by coordinates from the match id cell. In the spreadsheet, `team_name1` and `team_name2` must be the same that the Discord team role name or the Discord nickname of the players.   
