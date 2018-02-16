@@ -5,7 +5,8 @@
 | `::set_players_spreadsheet <spreadsheet_id> <range_team_name> <range_team> <incr_column> <incr_row> <n_team>` | `::set_players_spreadsheet 1234567890ABCDEF A2 B2:E2 0 N 8` |
 
 `<range_team_name>` must be a range. A range is an array of cells.   
-For example: `A2`, `B5:B`, `A1:E4`, `Sheet2!C3:D3`
+For example: `A2`, `B5:B`, `A1:E4`, `Sheet2!C3:D3`   
+**IMPORTANT:** If your sheet name (`Sheet2` in the example) has spaces in it, you **must** write the range with quotation marks (`"`). Example: `"My Sheet!A1:D6"`
 
 If your tournament does not have team, then replace `<range_team_name>` by `none`.   
 Example: `::set_players_spreadsheet 1234567890ABCDEF none B2 0 N 8`
