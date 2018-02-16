@@ -6,6 +6,7 @@
 
 `<range>` must be a range containing all the times and their corresponding data (team names, referee...). A range is an array of cells.   
 For example: `A2`, `B5:B`, `A1:E4`, `Sheet2!C3:D3`
+**IMPORTANT:** If your sheet name (`Sheet2` in the example) has spaces in it, you **must** write the range with quotation marks (`"`). Example: `"My Sheet!A1:D6"`
 
 `<team_name1_pos>`, `<team_name2_pos>`, `<referee_pos>` must be defined by coordinates from the match id cell. In the spreadsheet, `team_name1` and `team_name2` must be the same that the Discord team role name or the Discord nickname of the players.   
 For example, if `team_name1` is 1 cell to the right and 2 cells below, it would be: `(1, 2)`
