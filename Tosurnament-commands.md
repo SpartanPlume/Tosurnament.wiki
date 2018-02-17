@@ -7,6 +7,7 @@ Here is a list of each command:
 - [create_bracket](https://github.com/SpartanPlume/Tosurnament/wiki/create_bracket)
 - [get_bracket](https://github.com/SpartanPlume/Tosurnament/wiki/get_bracket)
 - [set_bracket_name](https://github.com/SpartanPlume/Tosurnament/wiki/set_bracket_name)
+- [set_bracket_role](https://github.com/SpartanPlume/Tosurnament/wiki/set_bracket_role)
 - [set_staff_channel](https://github.com/SpartanPlume/Tosurnament/wiki/set_staff_channel)
 - [set_admin_role](https://github.com/SpartanPlume/Tosurnament/wiki/set_admin_role)
 - [set_referee_role](https://github.com/SpartanPlume/Tosurnament/wiki/set_referee_role)
