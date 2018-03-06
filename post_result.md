@@ -17,4 +17,6 @@
 
 `<ban1_team1>; etc...` can be the string of your choice.
 
+If you want to post a result with scores that does not correspond to the mp links, you can use `::post_result_with_scores <match_id> <score_team1> <score_team2> <n_warmup> <best_of> <roll_team1> <roll_team2> <mp_link(s)> <ban1_team1>; <ban2_team1>; ...; <ban1_team2>; <ban2_team2>; ...`. It works like `::post_result` but you give the command the scores after the match id.
+
 **IMPORTANT:** You must be a referee to use this command.
