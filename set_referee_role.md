@@ -1,4 +1,4 @@
-**set_referee_role** sets the referee role. Currently not used.
+**set_referee_role** sets the referee role. Used by [take_match](https://github.com/SpartanPlume/Tosurnament/wiki/take_match) and [post_result](https://github.com/SpartanPlume/Tosurnament/wiki/post_result).
 
 | Command                     | Example                       |
 | --------------------------- | ----------------------------- |
