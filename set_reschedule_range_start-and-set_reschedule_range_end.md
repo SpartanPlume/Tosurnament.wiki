@@ -1,4 +1,4 @@
-**set_reschedule_range_begin** sets the beginning of a range. Reschedules are only authorized within this range. By default, there is no range.
+**set_reschedule_range_start** and **set_reschedule_range_end** sets the start/end of a range. Reschedules are only authorized within this range. By default, there is no range.
 
 | Command                                                 | Examples                                      |
 | ------------------------------------------------------- | --------------------------------------------- |
