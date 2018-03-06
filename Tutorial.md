@@ -44,37 +44,36 @@ You now have to set up the player and referee role. Use those commands:
 
 ### Set up the tournament
 
-Do you want some people to be able to set up the bot ?
+**Do you want some people to be able to set up the bot ?**
 
-**IF YES**:
-1. You can either create a role to add to those people, or use an existing one.
-2. Write `::set_admin_role <role>` where `<role>` is the admin role. For example: `::set_admin_role @Admin`
+- IF YES:
+   - `::set_admin_role <role>` where `<role>` is the admin role. For example: `::set_admin_role @Admin`
 
-Do you want the bot to notify the staff when a reschedule has been made ?
+**Do you want the bot to notify the staff when a reschedule has been made ?**
 
-**IF YES**:
-1. Create a channel where the bot will post those messages.
-2. Write `::set_staff_channel <staff_channel>` where `<staff_channel>` is your staff channel. For example: `::set_staff_channel #staff_channel`
+- IF YES:
+   - Create a channel where the bot will post those messages.
+   - Write `::set_staff_channel <staff_channel>` where `<staff_channel>` is your staff channel. For example: `::set_staff_channel #staff_channel`
 
-Do you want streamers to be able to take matches to stream ?
+**Do you want streamers to be able to take matches to stream ?**
 
-**IF YES**:
-- `::set_streamer_role <role>` where `<role>` is a role on your server. Example: `::set_streamer_role @Streamer`
+- IF YES:
+   - `::set_streamer_role <role>` where `<role>` is a role on your server. Example: `::set_streamer_role @Streamer`
 
-Do you want commentators to be able to take matches to commentate ?
+**Do you want commentators to be able to take matches to commentate ?**
 
-**IF YES**:
-- `::set_commentator_role <role>` where `<role>` is a role on your server. Example: `::set_commentator_role @Commentator`
+- IF YES:
+   - `::set_commentator_role <role>` where `<role>` is a role on your server. Example: `::set_commentator_role @Commentator`
 
-Do you want to differentiate Team Captain from Players ?
+**Do you want to differentiate Team Captain from Players ?**
 
-**IF YES**:
-- `::set_team_captain_role <role>` where `<role>` is a role on your server. Example: `::set_team_captain_role @Team Captain`
+- IF YES:
+   - `::set_team_captain_role <role>` where `<role>` is a role on your server. Example: `::set_team_captain_role @Team Captain`
 
-Do you want to ping only Team Captain for reschedule or the whole team ?
+**Do you want to ping only Team Captain for reschedule or the whole team ?**
 
-**IF ONLY TEAM CAPTAIN**:
-- `::set_ping_team False`
+- IF ONLY TEAM CAPTAIN:
+   - `::set_ping_team False`
 
 ## Step 4: Brackets
 
