@@ -31,7 +31,7 @@ First, you need to know:
 - Does your tournament has brackets or no ?
 - If yes, what are the names of your brackets ?
 
-If your tournament **does not** have bracket, on your server, write the create_tournament like this `::create_tournament RT "Random Tournament"`. Replace `RT` by your acronym and `Random Tournament` by your tournament's name
+If your tournament **does not** have bracket, on your server, write the create_tournament like this `::create_tournament RT "Random Tournament"`. Replace `RT` by your acronym and `Random Tournament` by your tournament's name.   
 **IMPORTANT**: No bracket means 1 bracket.
 
 If your tournament **does** have brackets, on your server, write the create_tournament like this `::create_tournament RT "Random Tournament" 2k-5k`. Replace `RT` by your acronym, `Random Tournament` by your tournament's name and `2k-5k` by the **name of one of your brackets**.
