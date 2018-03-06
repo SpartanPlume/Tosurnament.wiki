@@ -32,10 +32,15 @@ First, you need to know:
 - If yes, what are the names of your brackets ?
 
 If your tournament **does not** have bracket, on your server, write the create_tournament like this `::create_tournament RT "Random Tournament"`. Replace `RT` by your acronym and `Random Tournament` by your tournament's name
+**IMPORTANT**: No bracket means 1 bracket.
 
 If your tournament **does** have brackets, on your server, write the create_tournament like this `::create_tournament RT "Random Tournament" 2k-5k`. Replace `RT` by your acronym, `Random Tournament` by your tournament's name and `2k-5k` by the **name of one of your brackets**.
 
 Your tournament is now created!
+
+You now have to set up the player and referee role. Use those commands:
+- `::set_referee_role <role>` where `<role>` is a role on your server. Example: `::set_referee_role @Referee` (or `::set_referee_role Referee` works too)
+- `::set_player_role <role>` where `<role>` is a role on your server. Example: `::set_player_role @Player`
 
 ### Set up the tournament
 
@@ -43,11 +48,35 @@ Do you want some people to be able to set up the bot ?
 
 **IF YES**:
 1. You can either create a role to add to those people, or use an existing one.
-2. Write `::set_admin_role <role>` where `<role>` is the admin role. For example: `::set_admin_role @Admin` (or `::set_admin_role Admin` works too)
+2. Write `::set_admin_role <role>` where `<role>` is the admin role. For example: `::set_admin_role @Admin`
 
 Do you want the bot to notify the staff when a reschedule has been made ?
 
 **IF YES**:
-1. Create a channel where the bot will posted those messages.
+1. Create a channel where the bot will post those messages.
 2. Write `::set_staff_channel <staff_channel>` where `<staff_channel>` is your staff channel. For example: `::set_staff_channel #staff_channel`
+
+Do you want streamers to be able to take matches to stream ?
+
+**IF YES**:
+- `::set_streamer_role <role>` where `<role>` is a role on your server. Example: `::set_streamer_role @Streamer`
+
+Do you want commentators to be able to take matches to commentate ?
+
+**IF YES**:
+- `::set_commentator_role <role>` where `<role>` is a role on your server. Example: `::set_commentator_role @Commentator`
+
+Do you want to differentiate Team Captain from Players ?
+
+**IF YES**:
+- `::set_team_captain_role <role>` where `<role>` is a role on your server. Example: `::set_team_captain_role @Team Captain`
+
+Do you want to ping only Team Captain for reschedule or the whole team ?
+
+**IF ONLY TEAM CAPTAIN**:
+- `::set_ping_team False`
+
+## Step 4: Brackets
+
+### Set up a bracket
 
