@@ -1,5 +1,3 @@
-# Tutorial
-
 Hi, this is a tutorial on how to invite and setup the Tosurnament bot. Here we go !
 
 ## Step 1: Invite the bot on your server
