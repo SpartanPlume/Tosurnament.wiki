@@ -1,4 +1,4 @@
-**disable_name_change** allows to disable the [name_change]() command.
+**disable_name_change** allows to disable the [name_change](https://github.com/SpartanPlume/Tosurnament/wiki/name_change) command.
 
 | Command                 |
 | ----------------------- |
