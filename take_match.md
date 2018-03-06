@@ -4,4 +4,9 @@
 | ---------------------------- | -------------------------- |
 | `::take_match <match_id>...` | `::take_match 1A 2C 1B 3B` |
 
-**IMPORTANT:** You must be a referee to use this command.
+There is also specialized command if you have multiple roles (like Referee and Streamer for example) to take a match only as a specific role. Those works the same way and are:
+- `::take_match_as_referee`
+- `::take_match_as_streamer`
+- `::take_match_as_commentator`
+
+**IMPORTANT:** You must have a referee/streamer/commentator role to use this command.
