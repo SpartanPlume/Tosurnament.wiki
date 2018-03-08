@@ -77,3 +77,15 @@ You now have to set up the player and referee role. Use those commands:
 
 ### Set up a bracket
 
+If you want to change the name of the bracket, use `::set_bracket_name <name>` where `<name>` can be any string.
+
+#### Set up the players spreadsheet
+
+To set up the players spreadsheet (list of players), you need to use the [set_players_spreadsheet](https://github.com/SpartanPlume/Tosurnament/wiki/set_players_spreadsheet) command.   
+In this tutorial, for the sake of simplicity, we will use a template spreadsheet, but you can use your spreadsheet if you want (skip 1 in this case).
+
+1. Click [here](https://docs.google.com/spreadsheets/d/1mJEMk3E598NtESCNdmmIIvoqL5M_CZKUP-XqHifkTJI/edit?usp=sharing) and click on File -> Make a Copy...
+2. You now need to authorize the bot to read and write in your spreadsheet. You have 2 choices:
+   - Create an Edit shareable link: click on SHARE -> Get a shareable link -> Anyone with the link **can edit**
+   - Share the spreadsheet to the TosurnamentBot account: click on SHARE -> In the box below People, write `tosurnament.bot@gmail.com`
+3. 
