@@ -107,7 +107,7 @@ In this tutorial, for the sake of simplicity, we will use a template spreadsheet
    - Create an Edit shareable link: click on SHARE -> Get a shareable link -> Anyone with the link **can edit**
    - Share the spreadsheet to the TosurnamentBot account: click on SHARE -> In the box below People, write `tosurnament.bot@gmail.com`
 3. Get your spreadsheet id. Look at the url of your spreadsheet, it is written after `/d/` and before `/edit`. For example, in this url `https://docs.google.com/spreadsheets/d/1mJEMk3E598NtESCNdmmIIvoqL5M_CZKUP-XqHifkTJI/edit#gid=0`, the spreadsheet id is `1mJEMk3E598NtESCNdmmIIvoqL5M_CZKUP-XqHifkTJI`
-4. In your discord server, write `::set_schedules_spreadsheet <spreadsheet_id> "Team List!B3" "Team List!C3:F3" 0 N 16` where `<spreadsheet_id>` is the id from 3. `16` is the number of teams, you can have less, or more.
+4. In your discord server, write `::set_schedules_spreadsheet <spreadsheet_id> B:J B:B (1, 0) (3, 0) (6, 0) (7, 0) [(8, 0), (9, 0)] (4, 0, "%d %B") (5, 0, "%H:%M")` where `<spreadsheet_id>` is the id from 3.
 
 Done!
 
