@@ -102,14 +102,12 @@ You can add more columns in the sheet, but you must not change the emplacement o
 To set up the schedules spreadsheet (list of schedules), you need to use the [set_schedules_spreadsheet](https://github.com/SpartanPlume/Tosurnament/wiki/set_schedules_spreadsheet) command.   
 In this tutorial, for the sake of simplicity, we will use a template spreadsheet, but you can use your spreadsheet if you want (skip 1 in this case).
 
-1. Click [here](https://docs.google.com/spreadsheets/d/1mJEMk3E598NtESCNdmmIIvoqL5M_CZKUP-XqHifkTJI/edit?usp=sharing) and click on File -> Make a Copy...
+1. Click [here](https://docs.google.com/spreadsheets/d/1A0zgYzD8gGHkyISuaqTDxIhoiJ_3lDyTkF_M0IJ4K14/edit?usp=sharing) and click on File -> Make a Copy...
 2. You now need to authorize the bot to read and write in your spreadsheet. You have 2 choices:
    - Create an Edit shareable link: click on SHARE -> Get a shareable link -> Anyone with the link **can edit**
    - Share the spreadsheet to the TosurnamentBot account: click on SHARE -> In the box below People, write `tosurnament.bot@gmail.com`
 3. Get your spreadsheet id. Look at the url of your spreadsheet, it is written after `/d/` and before `/edit`. For example, in this url `https://docs.google.com/spreadsheets/d/1mJEMk3E598NtESCNdmmIIvoqL5M_CZKUP-XqHifkTJI/edit#gid=0`, the spreadsheet id is `1mJEMk3E598NtESCNdmmIIvoqL5M_CZKUP-XqHifkTJI`
-4. In your discord server:
-   - If you want to use the `Team List` sheet, write `::set_schedules_spreadsheet <spreadsheet_id> "Team List!B3" "Team List!C3:F3" 0 N 16` where `<spreadsheet_id>` is the id from 3. `16` is the number of teams, you can have less, or more.
-   - If you want to use the `Player List` sheet, write `::set_schedules_spreadsheet <spreadsheet_id> None "Team List!B3" 0 N 16` where `<spreadsheet_id>` is the id from 3. `16` is the number of players, you can have less, or more.
+4. In your discord server, write `::set_schedules_spreadsheet <spreadsheet_id> "Team List!B3" "Team List!C3:F3" 0 N 16` where `<spreadsheet_id>` is the id from 3. `16` is the number of teams, you can have less, or more.
 
 Done!
 
