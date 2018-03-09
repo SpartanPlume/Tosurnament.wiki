@@ -82,7 +82,7 @@ If you want to change the name of the bracket, use `::set_bracket_name <name>` w
 #### Set up the players spreadsheet
 
 To set up the players spreadsheet (list of players), you need to use the [set_players_spreadsheet](https://github.com/SpartanPlume/Tosurnament/wiki/set_players_spreadsheet) command.   
-In this tutorial, for the sake of simplicity, we will use a template spreadsheet, but you can use your spreadsheet if you want (skip 1 and 4 in this case).
+In this tutorial, for the sake of simplicity, we will use a template spreadsheet, but you can use your spreadsheet if you want (in this case, skip 1 and for 4, see how to use the command).
 
 1. Click [here](https://docs.google.com/spreadsheets/d/1mJEMk3E598NtESCNdmmIIvoqL5M_CZKUP-XqHifkTJI/edit?usp=sharing) and click on File -> Make a Copy...
 2. You now need to authorize the bot to read and write in your spreadsheet. You have 2 choices:
@@ -100,7 +100,7 @@ You can add more columns in the sheet, but you must not change the emplacement o
 #### Set up the schedules spreadsheet
 
 To set up the schedules spreadsheet (list of schedules), you need to use the [set_schedules_spreadsheet](https://github.com/SpartanPlume/Tosurnament/wiki/set_schedules_spreadsheet) command.   
-In this tutorial, for the sake of simplicity, we will use a template spreadsheet, but you can use your spreadsheet if you want (skip 1 and 4 in this case).
+In this tutorial, for the sake of simplicity, we will use a template spreadsheet, but you can use your spreadsheet if you want (in this case, skip 1 and for 4, see how to use the command).
 
 1. Click [here](https://docs.google.com/spreadsheets/d/1A0zgYzD8gGHkyISuaqTDxIhoiJ_3lDyTkF_M0IJ4K14/edit?usp=sharing) and click on File -> Make a Copy...
 2. You now need to authorize the bot to read and write in your spreadsheet. You have 2 choices:
