@@ -113,7 +113,7 @@ Done!
 
 You can add more columns in the sheet, but you must not change the emplacement of the initial columns.
 
-####Optional settings
+#### Optional settings
 
 **Do you want a challonge bracket to be automatically updated with the scores ?**
 
