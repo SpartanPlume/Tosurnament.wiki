@@ -112,3 +112,27 @@ In this tutorial, for the sake of simplicity, we will use a template spreadsheet
 Done!
 
 You can add more columns in the sheet, but you must not change the emplacement of the initial columns.
+
+####Optional settings
+
+**Do you want a challonge bracket to be automatically updated with the scores ?**
+
+- If YES:
+   - Go to your challonge -> Settings -> Advanced Options -> Permissions -> Share admin access to this tournament -> Write `TosurnamentBot`.
+   - `::set_challonge <url>` where `<url>` is the url of your challonge.
+
+**Do you want a specific role (bracket role) for players using the `::register` command ?**
+
+- IF YES:
+   - `::set_bracket_role <role>` where `<role>` is a role on your server. Example: `::set_bracket_role @2k-5k`
+
+**Do you want to change the name of the bracket ?**
+
+- IF YES:
+   - `::set_bracket_name <name>` where `<name>` is the new name of the bracket.
+
+#### Create a new bracket
+
+To create a new bracket, use `::create_bracket <name>` where `<name>` is the name of a new bracket. You can now set it up the same way than before.
+
+**IMPORTANT**: If you want to modify a previously created bracket, use `::get_bracket <name>` where `<name>` is the name of the bracket you want to do modifications on. If you don't remember the name of your brackets, use `::get_bracket` without parameters.
