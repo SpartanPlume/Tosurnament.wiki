@@ -126,11 +126,6 @@ You can add more columns in the sheet, but you must not change the emplacement o
 - IF YES:
    - `::set_bracket_role <role>` where `<role>` is a role on your server. Example: `::set_bracket_role @2k-5k`
 
-**Do you want to change the name of the bracket ?**
-
-- IF YES:
-   - `::set_bracket_name <name>` where `<name>` is the new name of the bracket.
-
 #### Create a new bracket
 
 To create a new bracket, use `::create_bracket <name>` where `<name>` is the name of a new bracket. You can now set it up the same way than before.
