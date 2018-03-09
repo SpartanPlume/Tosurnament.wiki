@@ -1,6 +1,6 @@
 Hi, this is a tutorial on how to invite and setup the Tosurnament bot. Here we go !
 
-## Step 1: Invite the bot on your server
+# Step 1: Invite the bot on your server
 
 1. You just need to click [here](https://discordapp.com/oauth2/authorize?&client_id=378433574602539019&scope=bot&permissions=0).
 2. Select the server on which the bot should be.
@@ -8,7 +8,7 @@ Hi, this is a tutorial on how to invite and setup the Tosurnament bot. Here we g
 
 Done!
 
-## Step 2: Link your account
+# Step 2: Link your account
 
 If you already linked your osu account to your discord account with the `::link` and `::auth` command, skip this step.
 
@@ -21,7 +21,7 @@ If there is an error, retry from 1. If the problem persists, contact me on disco
 
 Your account is now linked!
 
-## Step 3: Create the tournament
+# Step 3: Create the tournament
 
 First, you need to know:
 - What is the acronym of your tournament ?
@@ -40,7 +40,7 @@ You now have to set up the player and referee role. Use those commands:
 - `::set_referee_role <role>` where `<role>` is a role on your server. Example: `::set_referee_role @Referee` (or `::set_referee_role Referee` works too)
 - `::set_player_role <role>` where `<role>` is a role on your server. Example: `::set_player_role @Player`
 
-### Set up the tournament
+## Set up the tournament
 
 **Do you want some people to be able to set up the bot ?**
 
@@ -73,13 +73,13 @@ You now have to set up the player and referee role. Use those commands:
 - IF ONLY TEAM CAPTAIN:
    - `::set_ping_team False`
 
-## Step 4: Brackets
+# Step 4: Brackets
 
-### Set up a bracket
+## Set up a bracket
 
 If you want to change the name of the bracket, use `::set_bracket_name <name>` where `<name>` can be any string.
 
-#### Set up the players spreadsheet
+### Set up the players spreadsheet
 
 To set up the players spreadsheet (list of players), you need to use the [set_players_spreadsheet](https://github.com/SpartanPlume/Tosurnament/wiki/set_players_spreadsheet) command.   
 In this tutorial, for the sake of simplicity, we will use a template spreadsheet, but you can use your spreadsheet if you want (in this case, skip 1 and for 4, see how to use the command).
@@ -97,7 +97,7 @@ Done!
 
 You can add more columns in the sheet, but you must not change the emplacement of the initial columns.
 
-#### Set up the schedules spreadsheet
+### Set up the schedules spreadsheet
 
 To set up the schedules spreadsheet (list of schedules), you need to use the [set_schedules_spreadsheet](https://github.com/SpartanPlume/Tosurnament/wiki/set_schedules_spreadsheet) command.   
 In this tutorial, for the sake of simplicity, we will use a template spreadsheet, but you can use your spreadsheet if you want (in this case, skip 1 and for 4, see how to use the command).
@@ -113,7 +113,7 @@ Done!
 
 You can add more columns in the sheet, but you must not change the emplacement of the initial columns.
 
-#### Optional settings
+### Optional settings
 
 **Do you want a challonge bracket to be automatically updated with the scores ?**
 
@@ -126,7 +126,7 @@ You can add more columns in the sheet, but you must not change the emplacement o
 - IF YES:
    - `::set_bracket_role <role>` where `<role>` is a role on your server. Example: `::set_bracket_role @2k-5k`
 
-#### Create a new bracket
+### Create a new bracket
 
 To create a new bracket, use `::create_bracket <name>` where `<name>` is the name of a new bracket. You can now set it up the same way than before.
 
