@@ -113,7 +113,7 @@ Done!
 
 You can add more columns in the sheet, but you must not change the emplacement of the initial columns.
 
-### Optional settings
+## Optional settings
 
 **Do you want a challonge bracket to be automatically updated with the scores ?**
 
@@ -126,7 +126,7 @@ You can add more columns in the sheet, but you must not change the emplacement o
 - IF YES:
    - `::set_bracket_role <role>` where `<role>` is a role on your server. Example: `::set_bracket_role @2k-5k`
 
-### Create a new bracket
+## Create a new bracket
 
 To create a new bracket, use `::create_bracket <name>` where `<name>` is the name of a new bracket. You can now set it up the same way than before.
 
