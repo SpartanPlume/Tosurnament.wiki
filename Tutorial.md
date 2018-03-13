@@ -73,6 +73,11 @@ You now have to set up the player and referee role. Use those commands:
 - IF ONLY TEAM CAPTAIN:
    - `::set_ping_team False`
 
+**Do you want a custom message for the [post_result](https://github.com/SpartanPlume/Tosurnament/wiki/post_result) command ?**
+
+- IF YES:
+   - See how to use [this command](https://github.com/SpartanPlume/Tosurnament/wiki/set_post_result_message).
+
 # Step 4: Brackets
 
 ## Set up a bracket
