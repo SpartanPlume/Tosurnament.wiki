@@ -78,6 +78,11 @@ You now have to set up the player and referee role. Use those commands:
 - IF YES:
    - See how to use [this command](https://github.com/SpartanPlume/Tosurnament/wiki/set_post_result_message).
 
+**Do you want to handle the renaming task by yourself (or do you not want the bot to modify the names on the spreadsheet) ?
+
+- IF YES:
+   - `::disable_name_change`
+
 # Step 4: Brackets
 
 ## Set up a bracket
@@ -136,3 +141,66 @@ You can add more columns in the sheet, but you must not change the emplacement o
 To create a new bracket, use `::create_bracket <name>` where `<name>` is the name of a new bracket. You can now set it up the same way than before.
 
 **IMPORTANT**: If you want to modify a previously created bracket, use `::get_bracket <name>` where `<name>` is the name of the bracket you want to do modifications on. If you don't remember the name of your brackets, use `::get_bracket` without parameters.
+
+# Step 5: Reschedules
+
+**Do you want to prevent reschedules after 24 hours before the match (or another duration) ?**
+
+- IF YES:
+   - `::set_reschedule_hours_deadline <hour>` where `<hour>` is a number of hours.
+- IF NO:
+   - `::set_reschedule_hours_deadline 0`
+
+**Do you want to allow reschedules only after a specific day ?**
+
+- IF YES:
+   - `::set_reschedule_range_begin <day_name> <time: HH:mm>` where `<day_name>` is the name of one of the day of the week (example: `Tuesday`) and `<time: HH:mm>` is a time like `12:15`.
+
+**Do you want to allow reschedules only before a specific day ?**
+
+- IF YES:
+   - `::set_reschedule_range_end <day_name> <time: HH:mm>` where `<day_name>` is the name of one of the day of the week (example: `Tuesday`) and `<time: HH:mm>` is a time like `12:15`.
+
+# Step 6: Have the commands somewhere in your server
+
+So that people on your server can easily find the bot's commands, you need to copy the text below somewhere in your server.
+
+```
+Before using the **Tosurnament Bot**, please write `::link <username>` (where `<username>` is your osu! username) anywhere in the server.
+
+Here are the commands of the **Tosurnament Bot**:
+
+__For Players:__
+
+- `::register` gives you your roles.
+
+- `::reschedule <match_id> <date: dd/MM HH:mm>` allows you to reschedule a match.
+
+- `::get_matches` will dm you a list of your matches.
+
+- `::name_change` will change your nickname to your osu! username.
+
+
+__For Staffs:__
+
+- `::take_match <match_id(s)>` allows you to take one or multiples matches according to your roles.
+
+- `::take_match_as_referee <match_id(s)>` allows you to take one or multiples matches as a referee.
+
+- `::take_match_as_streamer <match_id(s)>` allows you to take one or multiples matches as a streamer.
+
+- `::take_match_as_commentator <match_id(s)>` allows you to take one or multiples matches as a commentator.
+
+- `::drop_match <match_id(s)>` allows you to drop one or multiples matches according to your roles. There is also `drop_match_as_*` like `take_match_as_*`.
+
+- `::get_matches` will dm you a list of all your taken matches.
+
+- `::name_change` will change your nickname to your osu! username.
+
+
+__For Referees:__
+
+- `::post_result <match_id> <n_warmup> <best_of> <roll_team1> <roll_team2> <mp_link(s)> <ban1_team1>; <ban2_team1>; ...; <ban1_team2>; <ban2_team2>; ...` will post the result of a match. Example: `::post_result 12C 2 9 42 69 "[https://osu.ppy.sh/community/matches/123, https://osu.ppy.sh/community/matches/380180]" No Title; Stargazer`
+
+- `::post_result_with_scores <match_id> <score_team1> <score_team2> <n_warmup> <best_of> <roll_team1> <roll_team2> <mp_link(s)> <ban1_team1>; <ban2_team1>; ...; <ban1_team2>; <ban2_team2>; ...` will post the result of a match with set scores. Useful if the mp link(s) does not have the good result of the match.
+```
