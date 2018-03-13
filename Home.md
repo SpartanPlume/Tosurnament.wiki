@@ -1,6 +1,6 @@
 Welcome to the Tosurnament wiki!
 
-For more information on how to start the Tosurnament, see [the readme](https://github.com/SpartanPlume/Tosurnament).
+For more information on how to start the Tosurnament, see [the tutorial](https://github.com/SpartanPlume/Tosurnament/wiki/Tutorial).
 
 # Commands
 
