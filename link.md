@@ -1,4 +1,4 @@
-**link** is a command that allows a user to link their osu! accoutn to their Discord account.
+**link** is a command that allows a user to link their osu! account to their Discord account.
 
 |         Command         |         Example        |
 | ----------------------- | ---------------------- |
