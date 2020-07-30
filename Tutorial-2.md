@@ -98,6 +98,12 @@ You can also change the name of a bracket by using: `;set_bracket_name <name>`.
 
 ---
 
+Before setting the spreadsheets, you need to authorize the bot to read and write in your spreadsheet. You have 2 choices:
+- Create an Edit shareable link: click on SHARE -> Get a shareable link -> Anyone with the link **can edit**
+- Share the spreadsheet to the TosurnamentBot account: click on SHARE -> In the box below People, write `tosurnament-bot@tosurnament-bot.iam.gserviceaccount.com` (don't worry if you receive a mail saying it didn't find the recipient)
+
+---
+
 First, the schedules spreadsheet settings:
 
 To set the schedules spreadsheet, use: `;set_schedules_spreadsheet <spreadsheet_id> <sheet_name>`. `<spreadsheet_id>` is the url or the id of the spreadsheet and `<sheet_name>` is the name of the sheet containing the schedules.
