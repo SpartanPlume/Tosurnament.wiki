@@ -10,10 +10,10 @@ Done!
 
 # Step 2: Link your account (optional)
 
-If you already linked your osu account to your discord account with the `::link` and `::auth` command, skip this step.
+If you already linked your osu account to your discord account with the `;link` and `;auth` command, skip this step.
 
 1. Activate `Allow direct messages from server members`. If it is not activated, go to `Settings` -> `Privacy & Safety` -> Activate `Allow direct messages from server members`
-2. On your server (where the bot is), you need to write the link command. For example: `::link Spartan Plume` if your osu! username is `Spartan Plume`.
+2. On your server (where the bot is), you need to write the link command. For example: `;link Spartan Plume` if your osu! username is `Spartan Plume`.
 3. Now you should have received a message from the bot. You have to copy paste the code as your location in your osu! userpage.
 4. In the direct message with the bot, or in the server, write `::auth`.
 
