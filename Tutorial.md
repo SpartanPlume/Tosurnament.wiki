@@ -1,5 +1,7 @@
 Hi, this is a tutorial on how to invite and setup the Tosurnament bot. Here we go !
 
+**IMPORTANT:** [New tutorial here](https://github.com/SpartanPlume/Tosurnament/wiki/Tutorial-2), not complete yet, but better than this one.
+
 # Step 1: Invite the bot on your server
 
 1. You just need to click [here](https://discordapp.com/api/oauth2/authorize?client_id=378433574602539019&permissions=402655296&scope=bot).
