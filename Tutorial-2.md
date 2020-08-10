@@ -96,13 +96,23 @@ __*Command:*__ `;set_match_notification_channel <channel>`
 
 ## Step 3.3: Miscellaneous settings
 
-### Reschedule deadline in hours
+### Reschedule deadline before current match time in hours
 
-It will be used during reschedule, checking that both the previous and new time of the match are in more than X hours, X being the number of hours set. **By default, it is set to 24.**
+It will be used during reschedule, checking that the previous time of the match are in more than X hours, X being the number of hours set. **By default, it is set to 6.**
 
-__*Command:*__ `;set_reschedule_deadline_hours <hours>`
+__*Command:*__ `;set_reschedule_deadline_hours_before_current_time <hours>`
 
-__*Example:*__ `;set_reschedule_deadline_hours 12`
+__*Example:*__ `;set_reschedule_deadline_hours_before_current_time 12`
+
+---
+
+### Reschedule deadline before new match time in hours
+
+It will be used during reschedule, checking that the new time of the match are in more than X hours, X being the number of hours set. **By default, it is set to 24.**
+
+__*Command:*__ `;set_reschedule_deadline_hours_before_new_time <hours>`
+
+__*Example:*__ `;set_reschedule_deadline_hours_before_new_time 12`
 
 ---
 
