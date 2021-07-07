@@ -6,6 +6,12 @@ Hi, this is a tutorial on how to invite and setup the Tosurnament bot. Here we g
 2. Select the server on which you want the bot to be.
 3. Click `Authorize`.
 
+## Step 1.1: Change the bot language if needed
+
+By default, the bot is in English. You can see the list of language available by using the `;set_language` command.  
+If you find a language to use, you can then use `;set_language <language>` with `<language>` being the chosen language. For example: `;set_language fr`.  
+If you do not find a language to use, you can contribute to this repository. Please check the README for more information.
+
 # Step 2: Create the tournament
 
 On your server, use this command: `;create_tournament <acronym> <name> [<bracket_name>]`.  
@@ -16,6 +22,11 @@ On your server, use this command: `;create_tournament <acronym> <name> [<bracket
 - `;create_tournament RT "Random Tournament" "Tier 1"`
 
 **IMPORTANT:** the `"` are mandatory for tournament name containing spaces.
+
+In case you did a mistake, you can use the following commands:
+- `;set_tournament_name <name>`
+- `;set_tournament_acronym <acronym>`
+- `;set_bracket_name <bracket_name>`
 
 Your tournament is now created!
 
@@ -116,6 +127,16 @@ __*Example:*__ `;set_reschedule_deadline_hours_before_new_time 12`
 
 ---
 
+### Reschedule deadline maximum date
+
+It will be used during reschedule, checking that the new time is before the specified date. The date format is `<day_of_the_week> <time: HH:mm>` where `<day_of_the_week>` is the day of the week in English in all letters (ex: Monday). The date is either in UTC by default, or uses the timezone defined with `;set_utc`.
+
+__*Command:*__ `;set_reschedule_deadline_end <day_of_the_week> <time: HH:mm>`
+
+__*Example:*__ `;set_reschedule_deadline_end Monday 12:00`
+
+---
+
 ### Ping team
 
 If you are hosting a team tournament, there is a ping team setting. It will ping a team when set to True, or the team captain when set to False (if the Team Captain role is not set, it will take the 1st player of the team). **By default, it is set to True.**
@@ -123,6 +144,16 @@ If you are hosting a team tournament, there is a ping team setting. It will ping
 __*Command:*__ `;set_ping_team <boolean>`
 
 __*Example:*__ `;set_ping_team false`
+
+---
+
+### Timezone
+
+Ff you are hosting a timezone-specific tournament, you can specify the timezone the bot will use when displaying and processing dates. The format to use is `+HH:mm` or `-HH:mm`. **By default, it is set to `+00:00`.**
+
+__*Command:*__ `;set_utc <tz_info>`
+
+__*Example:*__ `;set_utc +02:00`
 
 ---
 
@@ -214,22 +245,6 @@ __*Command:*__ `;set_schedules_spreadsheet_range_team2 <range>`
 
 ---
 
-### Range score team1
-
-It will be filled with the score of team1 when using the `post_result` command.
-
-__*Command:*__ `;set_schedules_spreadsheet_range_score_team1 <range>`
-
----
-
-### Range score team2
-
-It will be filled with the score of team2 when using the `post_result` command.
-
-__*Command:*__ `;set_schedules_spreadsheet_range_score_team2 <range>`
-
----
-
 ### Range date *(mandatory)*
 
 It will be used to get/change the match date.
@@ -242,7 +257,7 @@ __*Command:*__ `;set_schedules_spreadsheet_range_date <range>`
 
 It will be used to get/change the match time.
 
-__*Command:*__ `;set_schedules_spreadsheet_range_time <range>`
+__*Command:*__ `;set_schedules_spreadsheet_range_time [<range>]`
 
 ---
 
@@ -258,7 +273,7 @@ __*Command:*__ `;set_schedules_spreadsheet_range_referee <range>`
 
 It will be used to take/drop matches.
 
-__*Command:*__ `;set_schedules_spreadsheet_range_streamer <range>`
+__*Command:*__ `;set_schedules_spreadsheet_range_streamer [<range>]`
 
 ---
 
@@ -266,7 +281,23 @@ __*Command:*__ `;set_schedules_spreadsheet_range_streamer <range>`
 
 It will be used to take/drop matches.
 
-__*Command:*__ `;set_schedules_spreadsheet_range_commentator <range>`
+__*Command:*__ `;set_schedules_spreadsheet_range_commentator [<range>]`
+
+---
+
+### Range score team1
+
+It will be filled with the score of team1 when using the `post_result` command.
+
+__*Command:*__ `;set_schedules_spreadsheet_range_score_team1 [<range>]`
+
+---
+
+### Range score team2
+
+It will be filled with the score of team2 when using the `post_result` command.
+
+__*Command:*__ `;set_schedules_spreadsheet_range_score_team2 [<range>]`
 
 ---
 
@@ -274,7 +305,7 @@ __*Command:*__ `;set_schedules_spreadsheet_range_commentator <range>`
 
 It will be filled with the mp links of the match when using the `post_result` command.
 
-__*Command:*__ `;set_schedules_spreadsheet_range_mp_links <range>`.
+__*Command:*__ `;set_schedules_spreadsheet_range_mp_links [<range>]`.
 
 ---
 
@@ -290,9 +321,11 @@ __*Example:*__ `;set_schedules_spreadsheet_date_format %d/%m/%Y`
 
 ### Staff is a range
 
-To detail.
+If set to `False`, one cell can contain multiple staffs and there cannot be multiple cells for the same row. For example, a match will have a commentator cell that can have 2 commentators like: `Commentator A / Commentator B`. If set to `True`, one cell can only contain 1 staff but there can be multiple cells for the same row. For example, a match will have 2 commentator cells like: `Commentator A` | `Commentator B`. **By default, it is set to False.**
 
 __*Command:*__ `;set_schedules_spreadsheet_staff_is_range <boolean>`
+
+__*Example:*__ `;set_schedules_spreadsheet_staff_is_range True`
 
 ---
 
@@ -316,11 +349,11 @@ __*Example:*__ `;set_players_spreadsheet_sheet_name Player list`
 
 ---
 
-### Range team name *(mandatory in team brackets)*
+### Range team name *(mandatory, in team brackets only)*
 
-It will be used for every player command.
+It will be used for every player command. *Do not set it for single player tournament.*
 
-__*Command:*__ `;set_players_spreadsheet_range_team_name <range>`
+__*Command:*__ `;set_players_spreadsheet_range_team_name [<range>]`
 
 ---
 
@@ -332,11 +365,19 @@ __*Command:*__ `;set_players_spreadsheet_range_team <range>`
 
 ---
 
-### Range discord
+### Range discord (prefer using range discord id if possible)
 
-If you will not make the players use the `link`/`auth` commands, you will need to set the discord range, as it will be used to identify/ping the players.
+If you want to not make the player use the `link` command, you will need to set the discord or discord id range, as it will be used to identify/ping the players.
 
-__*Command:*__ `;set_players_spreadsheet_range_discord <range>`
+__*Command:*__ `;set_players_spreadsheet_range_discord [<range>]`
+
+---
+
+### Range discord id
+
+If you want to not make the player use the `link` command, you will need to set the discord or discord id range, as it will be used to identify/ping the players.
+
+__*Command:*__ `;set_players_spreadsheet_range_discord_id [<range>]`
 
 ---
 
@@ -354,16 +395,22 @@ __*Command:*__ `;set_bracket_role <role>`
 
 It will be filled automatically if using the `post_result` command.
 
-__*Command:*__ `;set_challonge <tourmanent_id>`, where `<tourmanent_id>` can be either the tournament url or id.
+__*Command:*__ `;set_challonge <tournament_id>`, where `<tournament_id>` can be either the tournament url or id.
 
 __*Example:*__ `;set_challonge https://challonge.com/testandroid/`
 
 ---
 
-### Post result channel
+# Step 5: More advanced settings and troubleshooting
 
-It will be the channel used when using the `post_result` command.
+TODO: Create pages and add links
 
-__*Command:*__ `;set_post_result_channel <channel>`
+In case you need, some troubleshooting commands are available. Please refer to this page.
 
----
+For more advanced settings, please refer to the pages below:
+- Registration
+- Qualifiers
+- Reaction for role message
+- Verification role/channel setup
+- Useful commands for staffs and players
+
