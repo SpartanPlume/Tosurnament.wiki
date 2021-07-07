@@ -166,7 +166,7 @@ __*Example:*__ `;set_utc +02:00`
 
 # Step 4: Bracket specific settings
 
-## Step 4.0: For multiple brackets tourmanent
+## Step 4.0: For multiple brackets tournament
 
 ### Create bracket
 
@@ -202,6 +202,16 @@ Before setting the spreadsheets, you need to authorize the bot to read and write
 - Create an Edit shareable link: click on SHARE -> Get a shareable link -> Anyone with the link **can edit**.
 - Share the spreadsheet to the TosurnamentBot account: click on SHARE -> In the box below People, write `tosurnament-bot@tosurnament-bot.iam.gserviceaccount.com` (don't worry if you receive a mail saying it didn't find the recipient).
 
+## Step 4.1.1: Important information about spreadsheets and ranges
+
+The `<range>` parameter present below is a google spreadsheet range. For more info, please check the A1 notation [here](https://developers.google.com/sheets/api/guides/concepts#a1_notation).
+
+All the ranges to set below **MUST BE REAL DATA AND NOT FORMULAS**. If you have information in different sheets (tabs) for the same spreadsheet, you can prefix a range like this: `Sheet Name!A2:A`.
+
+If you need to have separated ranges for the same range setting, you can do it like this: `A2:A,C2:C,E2:E,G2:G`.
+
+After setting up the spreadsheets, if you do manual updates to any of them, please remember to use `;sync_spreadsheet`. It shouldn't be needed most of the time, but it is better to always do it.
+
 ## Step 4.2: Schedules spreadsheet settings
 
 ### Schedules spreadsheet
@@ -227,7 +237,7 @@ __*Example:*__ `;set_schedules_spreadsheet_sheet_name Tier 2`
 
 It will be used for reschedule and taking/dropping matches. Even if there are different brackets, **every match id must be unique**.  
 
-__*Command:*__ `;set_schedules_spreadsheet_range_match_id <range>`, where `<range>` is a google spreadsheet range. For more info, please check [here](https://developers.google.com/sheets/api/guides/concepts#a1_notation).
+__*Command:*__ `;set_schedules_spreadsheet_range_match_id <range>`
 
 __*Example:*__ `;set_schedules_spreadsheet_range_match_id A2:A`
 
@@ -407,8 +417,6 @@ __*Example:*__ `;set_challonge https://challonge.com/testandroid/`
 ---
 
 # Step 5: Testing and advanced settings
-
-TODO: Create pages and add links
 
 After setting everything, you might want to test if everything works correctly. Please refer to [this page](https://github.com/SpartanPlume/Tosurnament/wiki/Testing) if you want to do testing of your settings.
 
