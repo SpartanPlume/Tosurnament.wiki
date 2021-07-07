@@ -414,7 +414,7 @@ After setting everything, you might want to test if everything works correctly. 
 
 For more advanced settings, please refer to the pages below:
 - [Registration](https://github.com/SpartanPlume/Tosurnament/wiki/Registration)
-- Qualifiers
+- [Qualifiers](https://github.com/SpartanPlume/Tosurnament/wiki/Qualifiers)
 - Qualifiers results **(DO NOT USE FOR NOW)**
 - Reaction for role message
 - Verification role/channel setup
