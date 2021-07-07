@@ -1,4 +1,11 @@
-Hi, this is a tutorial on how to invite and setup the Tosurnament bot. Here we go!
+Hi, this is a tutorial on how to invite and setup the Tosurnament bot.
+
+Just a little explanation of the nomenclature used below:
+- `<parameter>` means that the parameter is mandatory. **It does not mean you have to write `<parameter>` or `parameter`.**
+- `[<parameter>]` means that the parameter is optional. **It does not mean you have to write `[<parameter>]`, `<parameter>` or `parameter`.**
+
+Here we go!
+
 
 # Step 1: Invite the bot on your server
 
@@ -347,7 +354,7 @@ __*Example:*__ `;set_players_spreadsheet_sheet_name Player list`
 
 ### Range team name *(mandatory, in team brackets only)*
 
-It will be used for every player command. *Do not set it for single player tournament.*
+It will be used for every player command. **Do not set it for single player tournament.**
 
 __*Command:*__ `;set_players_spreadsheet_range_team_name [<range>]`
 
@@ -361,7 +368,7 @@ __*Command:*__ `;set_players_spreadsheet_range_team <range>`
 
 ---
 
-### Range discord (prefer using range discord id if possible)
+### Range discord *(use range discord id instead if possible)*
 
 If you want to not make the player use the `link` command, you will need to set the discord or discord id range, as it will be used to identify/ping the players.
 
