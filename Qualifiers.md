@@ -63,3 +63,7 @@ You need to set this value to know how many teams can be present in one row. For
 __*Command:*__ `;set_qualifiers_spreadsheet_max_teams_in_row <max_teams_in_row>`
 
 __*Example:*__ `;set_qualifiers_spreadsheet_max_teams_in_row 4`
+
+# Player command
+
+The command for players to register to a lobby is `;register_to_lobby <lobby_id>`. It will automatically remove the team from any other lobby if the team was in another one already. 
