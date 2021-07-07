@@ -418,7 +418,7 @@ __*Example:*__ `;set_challonge https://challonge.com/testandroid/`
 
 # Step 5: Testing and advanced settings
 
-After setting everything, you might want to test if everything works correctly. Please refer to [this page](https://github.com/SpartanPlume/Tosurnament/wiki/Testing) if you want to do testing of your settings.
+After setting everything, you might want to test if everything works correctly. Please refer to [this page](https://github.com/SpartanPlume/Tosurnament/wiki/Testing) if you want to test your settings.
 
 For more advanced settings, please refer to the pages below:
 - [Registration](https://github.com/SpartanPlume/Tosurnament/wiki/Registration)
