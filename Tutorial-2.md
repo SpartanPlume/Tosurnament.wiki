@@ -408,12 +408,13 @@ __*Example:*__ `;set_challonge https://challonge.com/testandroid/`
 
 TODO: Create pages and add links
 
-After setting everything, you might want to test if everything works correctly. Please refer to this page if you want to do testing of your settings.
+After setting everything, you might want to test if everything works correctly. Please refer to [this page](https://github.com/SpartanPlume/Tosurnament/wiki/Testing) if you want to do testing of your settings.
 
 For more advanced settings, please refer to the pages below:
 - Registration
 - Qualifiers
+- Qualifiers results **(DO NOT USE FOR NOW)**
 - Reaction for role message
 - Verification role/channel setup
 - Useful commands for staffs and players
-- Post result (DO NOT USE FOR NOW)
+- Post result **(DO NOT USE FOR NOW)**
