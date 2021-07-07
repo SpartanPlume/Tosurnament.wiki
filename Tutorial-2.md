@@ -404,11 +404,11 @@ __*Example:*__ `;set_challonge https://challonge.com/testandroid/`
 
 ---
 
-# Step 5: More advanced settings and troubleshooting
+# Step 5: Testing and advanced settings
 
 TODO: Create pages and add links
 
-In case you need, some troubleshooting commands are available. Please refer to this page.
+After setting everything, you might want to test if everything works correctly. Please refer to this page if you want to do testing of your settings.
 
 For more advanced settings, please refer to the pages below:
 - Registration
