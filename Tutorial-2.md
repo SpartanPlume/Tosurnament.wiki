@@ -206,7 +206,8 @@ Before setting the spreadsheets, you need to authorize the bot to read and write
 
 ### Schedules spreadsheet
 
-__*Command:*__ `;set_schedules_spreadsheet <spreadsheet_id> <sheet_name>`, where `<spreadsheet_id>` is the url or the id of the spreadsheet and `<sheet_name>` is the name of the sheet (tab) containing the schedules.
+__*Command:*__ `;set_schedules_spreadsheet <spreadsheet_id> <sheet_name>`, where `<spreadsheet_id>` is the url or the id of the spreadsheet and `<sheet_name>` is the name of the sheet (tab) containing the schedules. If no `<sheet_name>` is given as parameter, it will use the first sheet (tab) present in the spreadsheet.
+
 
 __*Example:*__ `;set_schedules_spreadsheet https://docs.google.com/spreadsheets/d/1A0zgYzD8gGHkyISuaqTDxIhoiJ_3lDyTkF_M0IJ4K14 Tier 1`
 
@@ -336,7 +337,8 @@ __*Example:*__ `;set_schedules_spreadsheet_staff_is_range True`
 
 ### Players spreadsheet
 
-__*Command:*__ `;set_players_spreadsheet <spreadsheet_id> <sheet_name>`, where `<spreadsheet_id>` is the url or the id of the spreadsheet and `<sheet_name>` is the name of the sheet (tab) containing the players list.
+__*Command:*__ `;set_players_spreadsheet <spreadsheet_id> <sheet_name>`, where `<spreadsheet_id>` is the url or the id of the spreadsheet and `<sheet_name>` is the name of the sheet (tab) containing the players list. If no `<sheet_name>` is given as parameter, it will use the first sheet (tab) present in the spreadsheet.
+
 
 __*Example:*__ `;set_players_spreadsheet https://docs.google.com/spreadsheets/d/1A0zgYzD8gGHkyISuaqTDxIhoiJ_3lDyTkF_M0IJ4K14 Players`
 
