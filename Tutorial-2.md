@@ -157,10 +157,6 @@ __*Example:*__ `;set_utc +02:00`
 
 ---
 
-## Step 3.4: Post result message settings
-
-You can also set a custom post result message. If you are interested, you can check this [Post Result Message Guide]().
-
 # Step 4: Bracket specific settings
 
 ## Step 4.0: For multiple brackets tourmanent
@@ -413,4 +409,4 @@ For more advanced settings, please refer to the pages below:
 - Reaction for role message
 - Verification role/channel setup
 - Useful commands for staffs and players
-
+- Post result (DO NOT USE FOR NOW)
