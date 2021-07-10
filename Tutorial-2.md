@@ -425,6 +425,6 @@ For more advanced settings, please refer to the pages below:
 - [Qualifiers](https://github.com/SpartanPlume/Tosurnament/wiki/Qualifiers)
 - Qualifiers results **(DO NOT USE FOR NOW)**
 - [Reaction for role message](https://github.com/SpartanPlume/Tosurnament/wiki/Reaction-for-role-message)
-- Verification role/channel setup
+- [Verification role/channel setup](https://github.com/SpartanPlume/Tosurnament/wiki/Verification-role-channel-setup)
 - Useful commands for staffs and players
 - Post result **(DO NOT USE FOR NOW)**
