@@ -421,10 +421,10 @@ __*Example:*__ `;set_challonge https://challonge.com/testandroid/`
 After setting everything, you might want to test if everything works correctly. Please refer to [this page](https://github.com/SpartanPlume/Tosurnament/wiki/Testing) if you want to test your settings.
 
 For more advanced settings, please refer to the pages below:
+- [Verification role/channel setup](https://github.com/SpartanPlume/Tosurnament/wiki/Verification-role-channel-setup)
 - [Registration](https://github.com/SpartanPlume/Tosurnament/wiki/Registration)
 - [Qualifiers](https://github.com/SpartanPlume/Tosurnament/wiki/Qualifiers)
-- Qualifiers results **(DO NOT USE FOR NOW)**
+- [Useful commands for staffs and players](https://github.com/SpartanPlume/Tosurnament/wiki/Useful-commands-for-staffs-and-players)
 - [Reaction for role message](https://github.com/SpartanPlume/Tosurnament/wiki/Reaction-for-role-message)
-- [Verification role/channel setup](https://github.com/SpartanPlume/Tosurnament/wiki/Verification-role-channel-setup)
-- Useful commands for staffs and players
+- Qualifiers results **(DO NOT USE FOR NOW)**
 - Post result **(DO NOT USE FOR NOW)**
