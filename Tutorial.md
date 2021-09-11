@@ -156,11 +156,21 @@ __*Example:*__ `;set_ping_team false`
 
 ### Timezone
 
-Ff you are hosting a timezone-specific tournament, you can specify the timezone the bot will use when displaying and processing dates. The format to use is `+HH:mm` or `-HH:mm`. **By default, it is set to `+00:00`.**
+If you are hosting a timezone-specific tournament, you can specify the timezone the bot will use when displaying and processing dates. The format to use is `+HH:mm` or `-HH:mm`. **By default, it is set to `+00:00`.**
 
 __*Command:*__ `;set_utc <tz_info>`
 
 __*Example:*__ `;set_utc +02:00`
+
+---
+
+### Date format
+
+If you want to use plain text date/time in your spreadsheets, you need to set this setting. This command uses specific flags that you can find [here](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes). **By default, it is set to `%d %B`.**
+
+__*Command:*__ `;set_date_format <date_format>`
+
+__*Example:*__ `;set_date_format %d/%m/%Y`
 
 ---
 
@@ -323,7 +333,9 @@ __*Command:*__ `;set_schedules_spreadsheet_range_mp_links [<range>]`.
 
 ---
 
-### Date format *(mandatory)*
+### Date format *(deprecated)*
+
+This command has been changed to `;set_date_format`. Also, the bot can now read date and time without needing to change the format to `Plain Text`.
 
 It will be used to read/write the right format in the match schedule. This command uses specific flags that you can find [here](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes). **By default, it is set to `%d %B`.**
 
