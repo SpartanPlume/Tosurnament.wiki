@@ -2,6 +2,6 @@
 
 |         Command         |         Example        |
 | ----------------------- | ---------------------- |
-| `::link <osu_username>` | `::link Spartan Plume` |
+| `::link` | `::link` |
 
 This command should send you a direct message with instructions to follow. If you don't receive the message, make sure you `Allow direct messages from server members.`
